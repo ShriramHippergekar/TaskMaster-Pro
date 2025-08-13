@@ -18,6 +18,3 @@ docker-compose up --build
 ## Demo credentials
 - Email: `asha@example.com`
 - Password: `password1`
-
-Notes:
-- This project is demo-ready but still uses plaintext passwords and a demo JWT secret — please secure before production.
