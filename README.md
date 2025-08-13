@@ -1,14 +1,5 @@
 # TaskMaster Pro 
 
-## What's included
-- JWT-based auth with login/register (`/api/auth`)
-- Frontend login flow storing token in localStorage
-- Kanban-style drag & drop with animations using **react-beautiful-dnd**
-- Edit task modal + comments
-- Backend tests (MockMvc): tasks, auth, comments
-- Frontend tests: basic render test
-- Docker & docker-compose for easy local deployment
-
 ## Run locally
 1. Ensure Docker is running.
 2. From project root:
