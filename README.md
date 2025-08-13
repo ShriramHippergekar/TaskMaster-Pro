@@ -1,4 +1,4 @@
-# TaskMaster Pro — Final Enhanced (react-beautiful-dnd, full tests)
+# TaskMaster Pro 
 
 ## What's included
 - JWT-based auth with login/register (`/api/auth`)
